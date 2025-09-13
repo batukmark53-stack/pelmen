@@ -1,16 +1,67 @@
-# This is a sample Python script.
+#class Oguretz:
+   #def data(self, name, sex):
+       #self.age = 7
+       #print(name, "ovosh", self.age, sex)
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+#oguretz1 = Oguretz()
+#oguretz1.data( "crack", "m")
+
+#oguretz2 = Oguretz()
+#oguretz2.data("hrus",  "w" )
+
+#def data(name):
+    #age= 6
+    #print(name, "ovosh")
+
+#a = data("dikiy ogurets")
 
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+#class Oguretz:
+   #def __init__(self, name, sex):
+       #self.age = 7
+       #print(name, "ovosh", self.age, sex)
+
+#oguretz1 = Oguretz("pomidor", "m")
+
+#oguretz2 = Oguretz("perets", "w")
+
+#class Oguretz:
+    #def __init__(self, name, age):
+        #self.a = name
+        #self.b = age
 
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+#oguretz1 = Oguretz("ovosh", age=6)
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+#print(oguretz1.a)
+#print(oguretz1.b)
+
+
+
+
+class Car:
+
+    def __init__(self, brand, model, year, color):
+        self.brand = brand
+        self.model = model
+        self.year = year
+        self.color = color
+
+
+    def display_info(self):
+        print(f"Інформація про автомобіль:")
+        print(f"  Марка: {self.brand}")
+        print(f"  Модель: {self.model}")
+        print(f"  Рік випуску: {self.year}")
+        print(f"  Колір: {self.color}")
+        print("-" * 20)  # Adds a separator for better readability
+
+
+car1 = Car("Toyota", "Corolla", 2022, "Сірий")
+car2 = Car("Ford", "Mustang", 1969, "Червоний")
+car3 = Car("Tesla", "Model 3", 2024, "Чорний")
+
+
+car1.display_info()
+car2.display_info()
+car3.display_info()
